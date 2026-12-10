@@ -34,7 +34,7 @@ public static int sumOfDigit(int n)
 		sum+=r;
 		n=n/10;
 	}
-	
 	return sum;
 }
+
 }
