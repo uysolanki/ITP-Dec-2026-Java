@@ -6,6 +6,8 @@ public class BookMyShow4 {
 	{   //                  i                   1
 		//            0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5
 		//int seats[]= {0,0,1,0,0,0,1,1,1,0,0,0,0,0,0,0};   //sum=10
+		//			  i	
+		//            0 1 2 3 4
 		int seats[]= {1,1,0,0,1};
 		//int seats[]= {}; 
 		//int seats[]=null;
@@ -37,7 +39,10 @@ public class BookMyShow4 {
 		
 		if(sum==seats.length)
 			return -1;
-		
+		                                                                    //              j
+																			//		      i	
+																		//            0 1 2 3 4
+																	//	int seats[]= {1,1,0,1,1};        counter=0
 		System.out.println("qwe");
 		int i;
 		for(i=0;i<seats.length;i++)
@@ -61,7 +66,6 @@ public class BookMyShow4 {
 				}
 			}	
 		}
-		
 		return -1;	
 	}
 }
