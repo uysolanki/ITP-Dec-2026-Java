@@ -1,13 +1,34 @@
-package day9;
+package day10;
 
 public class SuperMario {
 
 	public static void main(String[] args) {
+		 
+		      //                   p
+		//int clouds[]= {0,0,1,0,0,0,0};
+//		int clouds[]= {0,0,1,0,0,0};
+//		int clouds[]= {0};
+		int clouds[]= {0,0};
+		int jumpCounter=0; //1,2,3,4
 		
+		
+		for(int position=0;position<clouds.length-1;)
+		{
+			if(position+2 <clouds.length &&clouds[position+2]==0)
+			{
+				position+=2;
+				jumpCounter++;
+			}
+			else
+			{
+				position+=1;
+				jumpCounter++;
+			}
+		}
+		System.out.println(jumpCounter);
 	}
 
 }
-
 
 //                                                      mario
 //start                        							end
