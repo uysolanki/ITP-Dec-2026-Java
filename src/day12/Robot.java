@@ -6,8 +6,8 @@ public static void main(String[] args) {
 //	int r=2;
 //	int c=3;
 	
-	int r=2;
-	int c=6;
+	int r=3;
+	int c=7;
 	
 	int dp[][]=new int[r][c];
 	

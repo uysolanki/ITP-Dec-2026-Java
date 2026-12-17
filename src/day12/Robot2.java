@@ -6,15 +6,15 @@ public static void main(String[] args) {
 //	int r=2;
 //	int c=3;
 	
-//     int prices[][]= {
-//    		 {0,10,5},
-//    		 {8,15,0}
-//     };
-     
      int prices[][]= {
-    		 {0,10,5,6,9,12},
-    		 {8,15,0,15,4,8}
+    		 {0,10,5},
+    		 {8,15,0}
      };
+     
+//     int prices[][]= {
+//    		 {0,10,5,6,9,12},
+//    		 {8,15,0,15,4,8}
+//     };
      
  	int r=prices.length;
  	int c=prices[0].length;
